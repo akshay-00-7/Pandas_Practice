@@ -1,0 +1,42 @@
+    #theory
+
+data cleaning and data summrized preparing
+and cleaning big data set also handling ,analyzing,
+data 
+
+
+#role of pandas
+
+data scientist
+data analyzing
+machine learning engineer
+ai engineer 
+
+
+what is pandas ..? 
+  pandas is a powefull and popular library in
+  python for data manipulation and data analyzing
+
+
+
+ why we use pandas 
+
+1 understand to data set 
+2 identify  the problems 
+3 plan next steps 
+
+
+pandas give solutions 
+
+ 1 number of rows and columns(df.saphe)
+ 2 data k info jaan ne k liye (df.info)
+ 3 data ko describe krne k liye (df.describe)
+ 4 what type of your data (df.info)
+ 5 miss the value ..?(df.isnull)
+ 6 column name (df.columns)
+ 7 int and float (df.info)
+ 8 mean medium and mode bhi dikhata hai(df.describe) 
+ 9 select the specific column df["name" ] and [["name","name2","name3"]]
+ 10 filtring the rows 
+ 11 combind multiple conditions 
+
